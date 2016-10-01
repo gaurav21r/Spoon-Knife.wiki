@@ -7,8 +7,8 @@ Welcome to the Spoon-Knife wiki!
    <p> A1: JavaScript </p> 
 </details>
 
-<h2> 
-  <summary>Q1: What is the best Language in the World? </summary>
+<details> 
+  <summary><h2>Q1: What is the best Language in the World?</h2> </summary>
    <p> A1: JavaScript </p> 
-</h2>
+</details>
 
