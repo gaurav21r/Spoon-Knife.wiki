@@ -3,8 +3,10 @@ Welcome to the Spoon-Knife wiki!
 <h1> heading </h1>
 
 <details> 
-  <summary>Q1: What is the best Language in the World? </summary>
-   <p> A1: JavaScript </p> 
+<summary>Query logs</summary>
+<div>
+<pre>
+</div> 
 </details>
 
 <details> 
