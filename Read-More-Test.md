@@ -4,8 +4,6 @@ Welcome to the Spoon-Knife wiki!
 
 <details> 
 <summary>Error logs</summary>
-<div>
-<pre>
 ```
 [    0.000000] Initializing cgroup subsys cpuset
 [    0.000000] Initializing cgroup subsys cpu
@@ -543,9 +541,7 @@ maintanance mode. shutdown or reboot will not work.
 Give root password for maintenance
 
 (or type Control-D to continue):
-```
-</div>
-</details>
+
 
 
 
