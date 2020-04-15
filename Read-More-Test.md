@@ -9,9 +9,9 @@ Welcome to the Spoon-Knife wiki!
 </div> 
 </details>
 
-<details> 
+<Error log> 
   
    A1: JavaScript 
 
-</details>
+</Error log>
 
